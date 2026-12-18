@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -9,248 +8,128 @@
   background-color: transparent;
 }
 
-.container {
-  padding: 0 400px;
+
+.svg1 {
+  width: 1000px;
+  height: 1000px;
 }
 
-.menu {
-  display: flex;
-  align-items: center;
-  gap: 50px;
+.rect1 {
+  fill: #0004ff;
+  stroke: #926b45;
+  stroke-width: 5px;
+  x: 150px;
+  y: 180px;
+  width: 200px;
+  height: 180px;
+  animation: rect1 3s infinite alternate;
 }
 
-.menuItem {
-  color: #000;
-  font-family: "Roboto", sans-serif;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 164.063%; /* 26.25px */
-  letter-spacing: 1.6px;
+.circle1 {
+  fill: #ff0000;
+  stroke: #926b45;
+  stroke-width: 5px;
+  cx: 520px;
+  cy: 260px;
+  r: 85px;
+  animation: circle 3s infinite alternate;
 }
 
-.active {
-  color: #34547A;
-  font-weight: 500;
+.rect2 {
+  fill: #926b45;
+  stroke: aqua;
+  stroke-width: 5px;
+  x: 650px;
+  y: 180px;
+  width: 280px;
+  height: 180px;
+  animation: rect2 3s infinite alternate;
 }
 
-.main {
-  margin: 160px 0 60px;
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  justify-content: center;
-  gap: 60px;
-}
-.main__heading {
-  color: #000;
-  font-size: 48px;
-  font-weight: 500;
-  font-family: "Roboto", sans-serif;
-}
-.main__text {
-  color: #727272;
-  font-size: 16px;
-  font-weight: 400;
-  font-family: "Roboto", sans-serif;
-  width: 30%;
-  line-height: 164.063%; /* 26.25px */
-}
-.main__btn {
-  color: #FFF;
-  font-size: 16px;
-  font-weight: 400;
-  font-family: "Roboto", sans-serif;
-  background-color: #34547A;
-  padding: 25px 41px;
-  letter-spacing: 1.6px;
+.ellipse1 {
+  fill: #14ccbd;
+  stroke: black;
+  stroke-width: 5px;
+  cx: 260px;
+  cy: 500px;
+  rx: 150px;
+  ry: 80px;
+  animation: ellipse 3s infinite alternate;
 }
 
-.section1 {
-  background: #FFF;
-  padding-top: 80px;
-  padding-bottom: 80px;
+
+@keyframes rect1 {
+  0% {
+    fill: #0004ff;
+    stroke: #14ccbd;
+  }
+
+  50% {
+    fill: #1a1c80;
+    stroke: #147a81;
+  }
+
+  100% {
+    fill: #4390f5;
+    stroke: #ff0000;
+  }
+
+  
 }
 
-.section2 {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: #FFF;
+@keyframes rect2 {
+  0% {
+    fill: #0ecf8f;
+    stroke: #b6dd0a;
+  }
+
+  50% {
+    fill: #020324;
+    stroke: #ebc10a;
+  }
+
+  100% {
+    fill: #4e7ebd;
+    stroke: #a8841f;
+  }
+
+  
 }
 
-.section__text {
-  color: #727272;
-  font-size: 16px;
-  font-weight: 400;
-  font-family: "Roboto", sans-serif;
-  text-align: center;
-  width: 30%;
-  padding-bottom: 100px;
+@keyframes circle {
+  0% {
+    fill: #427564;
+    stroke: #bfe41a;
+  }
+
+  50% {
+    fill: #616280;
+    stroke: #e7ca47;
+  }
+
+  100% {
+    fill: #c5c5c5;
+    stroke: #e6b634;
+  }
+
+  
 }
 
-.section__heading {
-  color: #000;
-  font-size: 32px;
-  font-weight: 500;
-  font-family: "Roboto", sans-serif;
-  padding-top: 135px;
-  padding-bottom: 50px;
-  text-align: center;
-}
+@keyframes ellipse {
+  0% {
+    fill: #3d7e68;
+    stroke: #272b14;
+  }
 
-.section3 {
-  padding-top: 100px;
-  padding-bottom: 100px;
-  background-color: #34547A;
-}
+  50% {
+    fill: #b6b7e0;
+    stroke: #ffd413;
+  }
 
-.list {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 60px;
-}
-.list__item {
-  display: flex;
-  align-items: end;
-  justify-content: center;
-  gap: 15px;
-}
-.list__item__block {
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  gap: 5px;
-}
-.list__item__block > span:first-child {
-  color: #FFF;
-  font-size: 21px;
-  font-weight: 500;
-  font-family: "Roboto", sans-serif;
-}
-.list__item__block > span:last-child {
-  color: #FFF;
-  font-size: 16px;
-  font-weight: 400;
-  font-family: "Roboto", sans-serif;
-  line-height: 164.063%;
-}
+  100% {
+    fill: #4b5b6e;
+    stroke: #1a1301;
+  }
 
-.section4 {
-  padding-top: 100px;
-  padding-bottom: 100px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  background-color: #FFF;
-  gap: 50px;
+  
 }
-.section4__video {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  aspect-ratio: 16/9;
-  background: url("./img/Video.jpg");
-  background-size: cover;
-  max-width: 100%;
-  width: 721px;
-  height: auto;
-}
-.section4__video > svg {
-  width: 65px;
-  height: 65px;
-}
-
-.section5 {
-  background-color: #34547A;
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  justify-content: center;
-  padding-top: 50px;
-  padding-bottom: 50px;
-  gap: 20px;
-}
-.section5__text1 {
-  color: #FFF;
-  font-size: 21px;
-  font-weight: 500;
-  font-family: "Roboto", sans-serif;
-}
-.section5__text2 {
-  color: #FFF;
-  font-size: 13px;
-  font-weight: 400;
-  font-family: "Roboto", sans-serif;
-  line-height: 164.063%; /* 21.328px */
-}
-
-@media (max-width: 1440px) {
-  .container {
-    padding: 25px 40px;
-  }
-  .menu {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-  }
-  .main__text {
-    width: 50%;
-  }
-  .list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  .section__text {
-    width: 50%;
-  }
-  .main {
-    margin: 150px 0px 20px;
-    gap: 20px;
-  }
-  .section4 {
-    margin: 50px 0px 100px;
-    gap: 20px;
-  }
-}
-@media (max-width: 768px) {
-  .container {
-    padding: 25px 35px;
-  }
-  .menu {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-  }
-  .main__text {
-    color: #727272;
-    font-family: "Roboto", sans-serif;
-    font-size: 16px;
-    font-weight: 400;
-    width: 100%;
-    line-height: 164.063%; /* 26.25px */
-  }
-  .list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-  .section__text {
-    width: 100%;
-  }
-  .main {
-    margin: 100px 0px 40px;
-    gap: 20px;
-  }
-  .main__heading {
-    font-size: 38px;
-  }
-  .section4__video > svg {
-    width: 50px;
-    height: 50px;
-  }
-}/*# sourceMappingURL=style.css.map */
